@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyectos Publicos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Listado Publico de Proyectos</h1>
+        <p>Consulta los proyectos publicados y filtra por texto, ciclo o curso.</p>
+      </header>
+
+      <section class="filters" aria-label="Filtros de busqueda">
+        <div class="field">
+          <label for="texto">Texto</label>
+          <input id="texto" name="texto" type="text" placeholder="Ej: biblioteca, app..." />
+        </div>
+
+        <div class="field">
+          <label for="ciclo">Ciclo</label>
+          <select id="ciclo" name="ciclo">
+            <option value="">Todos</option>
+            <option value="DAM">DAM</option>
+            <option value="ASIR">ASIR</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="curso">Curso</label>
+          <select id="curso" name="curso">
+            <option value="">Todos</option>
+            <option value="1DAM">1DAM</option>
+            <option value="2DAM">2DAM</option>
+            <option value="1ASIR">1ASIR</option>
+            <option value="2ASIR">2ASIR</option>
+          </select>
+        </div>
+
+        <button id="limpiar" type="button">Limpiar filtros</button>
+      </section>
+
+      <section>
+        <p id="resumen" class="summary"></p>
+        <div id="lista" class="grid"></div>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

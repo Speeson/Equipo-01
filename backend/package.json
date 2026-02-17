@@ -1,0 +1,16 @@
+{
+  "name": "proyectos-publicos-backend",
+  "version": "1.0.0",
+  "description": "API y frontend para listado publico de proyectos",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20.20.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
